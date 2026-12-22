@@ -9,5 +9,5 @@ with open("/Users/user/PycharmProjects/Mail Merge Project/input/letters/starting
 
         name = letter.replace("mohanad", n)
         with open(f"/Users/user/PycharmProjects/Mail Merge Project/Output/ReadyToSend/letter for {stripped_name}.docx", mode="w") as new_letter:
-            new_letter.write(stripped_name)
+            new_letter.write(name)
 
